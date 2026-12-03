@@ -26,7 +26,7 @@ The same three widgets run on KDE Plasma 6. A small user service, `opnsense-widg
 
 Requirements: Plasma 6, Qt WebEngine for QML (Fedora: `qt6-qtwebengine`), and `secret-tool` (Fedora: `libsecret`) to keep the API key in KWallet or GNOME Keyring.
 
-To install from source instead of the [packages](#linux-packages), build the daemon (from Windows or Linux, any machine with the .NET 8 SDK), then copy the `linux/` folder to the Linux machine and run the installer there:
+To install from source instead of the [packages](#linux-packages), build the daemon (from Windows or Linux, any machine with the .NET 10 SDK), then copy the `linux/` folder to the Linux machine and run the installer there:
 
 ```bash
 dotnet publish src/OPNsenseWidgets.Linux -c Release -r linux-x64 -o linux/dist

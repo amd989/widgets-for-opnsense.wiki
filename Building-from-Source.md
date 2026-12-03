@@ -2,7 +2,7 @@ Most people should install from the [Microsoft Store](https://apps.microsoft.com
 
 - Windows 11 with **Developer Mode** enabled (Settings > System > For developers), needed to deploy an unsigned MSIX
 - Visual Studio 2026 with the **.NET desktop development** and **Windows App SDK** workloads
-- .NET 8 SDK or later
+- .NET 10 SDK or later
 - An OPNsense router reachable from your PC, and an API key for it (see [OPNsense API user](OPNsense-API-User))
 
 Build the provider:

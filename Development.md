@@ -20,7 +20,7 @@ Keep in mind:
 
 ```
 src/
-  OPNsenseWidgets.Core/         Shared by Windows and Linux (net8.0)
+  OPNsenseWidgets.Core/         Shared by Windows and Linux (net10.0)
     Hosting/                    WidgetController (views, page messages, actions, refresh), IWidgetHost, WebAssets
     Api/                        OPNsense HTTP client (Basic Auth) and response models
     Configuration/              Settings file, credential store interface
@@ -47,7 +47,7 @@ linux/
 
 ## Tech stack
 
-- C# / .NET 8 (`net8.0-windows10.0.19041.0` for Windows, `net8.0` for Core and the Linux daemon)
+- C# / .NET 10 (`net10.0-windows10.0.19041.0` for Windows, `net10.0` for Core and the Linux daemon)
 - Windows App SDK 1.8 (widget provider APIs, web content widgets)
 - HTML/CSS/JS widget pages, embedded in the app
 - Adaptive Cards 1.5 as the fallback
